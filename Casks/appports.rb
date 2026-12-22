@@ -1,6 +1,6 @@
 cask "appports" do
-  version "2.7.0"
-  sha256 "d2daa0ad1ef1971053213987375a46b3aecc6f7367736e87b787a4c73d69dc0f"
+  version "2.7.1"
+  sha256 "403e64d473e9bb603f95b53c50a77104980452765ae012df508301123101d521"
 
   url "https://github.com/wzh4869/AppPorts/releases/download/#{version}/AppPorts#{version}.dmg"
   name "AppPorts"
